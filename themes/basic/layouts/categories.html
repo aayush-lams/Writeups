@@ -1,0 +1,16 @@
+{{ define "title" }}View by Category — {{ .Site.Title }}{{ end }}
+{{ define "main" }}
+<section id="categories" class="pageSection homeSection">
+  <h2 class="pageHead">Writeups</h2>
+  <p class="desc">{{ .Site.Params.description }}</p>
+  <h2 class="categoriesHead">Categories</h2>
+  <ul class="workList">
+    {{ range .Site.Menus.categories }}
+    <li><a href="{{ .URL | relURL }}">
+        <div class="workName">{{ .Name }}</div>
+        <div class="workDescription">{{ .Name }} write-ups</div>
+      </a></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

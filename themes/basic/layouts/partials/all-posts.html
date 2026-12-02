@@ -1,6 +1,6 @@
-{{ define "title" }}All Posts — {{ .Site.Title }}{{ end }}
-{{ define "main" }}
 <section id="allPostsSection" class="pageSection listSection">
+  <h2 class="pageHead">Writeups</h2>
+  <p class="desc">{{ .Site.Params.description }}</p>
   <h2 class="categoriesHead">All Posts</h2>
   {{ $sorted := .Site.RegularPages.ByLastmod.Reverse }}
   <ul class="workList">
@@ -20,4 +20,3 @@
     {{ end }}
   </ul>
 </section>
-{{ end }}
